@@ -30,6 +30,8 @@ const jobs = [
   { name: 'swiftsail', src: 'assets/source/swiftsail.png', frame: true },
   { name: 'furwell', src: 'assets/source/furwell.png', frame: true },
   { name: 'dismap', src: 'assets/source/dismap.png', frame: true },
+  // Skipped until assets/source/hinaycafe.png exists.
+  { name: 'hinaycafe', src: 'assets/source/hinaycafe.png', frame: true },
 ];
 
 const FRAME_RATIO = 16 / 10;

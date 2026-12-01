@@ -5,7 +5,7 @@ export const about = {
   body: 'Computer Engineering graduate, Cum Laude, based in Cebu. I work across web, mobile and AI, and I like owning a product from first sketch to store release.',
   facts: [
     { value: 'Cum Laude', label: 'B.S. Computer Engineering, 2026' },
-    { value: '7 projects', label: 'Web, mobile and embedded builds' }, // TODO: confirm this fact.
+    { value: '8 projects', label: 'Web, mobile and embedded builds' }, // TODO: confirm this fact.
     { value: '3 platforms', label: 'Web, iOS and Android' },
   ],
 };
@@ -13,7 +13,7 @@ export const about = {
 export const services = [
   {
     title: 'Full-stack engineering',
-    body: 'React, TypeScript, Node.js and Laravel apps with clean APIs.',
+    body: 'React, TypeScript, Node.js and Laravel apps with clean APIs. I also build WordPress themes and plugins and work with Shopify.',
     icon: 'database',
   },
   {

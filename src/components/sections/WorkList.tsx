@@ -89,7 +89,8 @@ export function WorkList({ spotlight }: { spotlight?: number }) {
                   </span>
                 )}
               </span>
-              <span className="hidden text-[18px] md:block">{meta(p)}</span>
+              {/* Capped so a long stack wraps instead of squeezing the title. */}
+              <span className="hidden text-[18px] md:block md:max-w-[22em]">{meta(p)}</span>
               <span
                 aria-hidden="true"
                 className="text-[24px] transition-transform duration-[250ms] ease-zine group-hover:rotate-45 group-focus-visible:rotate-45 group-data-[spot=true]:rotate-45 sm:text-[30px]"
