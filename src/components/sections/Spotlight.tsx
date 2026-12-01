@@ -147,7 +147,7 @@ function Slide({ project, position, total, dir, reduced }: { project: Project; p
           </div>
           <div className="md:mt-6">
             <ul aria-label="Stack" className="m-0 mt-5 flex list-none flex-wrap gap-2 p-0 sm:gap-2.5 md:mb-7 md:mt-0">
-              {project.tech.map((tech) => (
+              {(project.spotlightTech ?? project.tech).map((tech) => (
                 <li key={tech} className={`inline-block rounded-[4px] px-2.5 py-[5px] text-[14px] font-semibold sm:px-3 sm:py-1.5 sm:text-[15px] ${t.chip}`}>
                   {tech}
                 </li>
@@ -166,9 +166,17 @@ function Slide({ project, position, total, dir, reduced }: { project: Project; p
         <div className="relative mt-6 min-h-0 flex-1 [--fs:5px] [--pn:23px] [--tb:26px] [container-type:size] sm:[--fs:7px] sm:[--pn:28px] sm:[--tb:34px] md:mt-0 md:h-full">
           <div className="flex h-full items-start gap-4">
             <div
-              className={`flex shrink-0 flex-col border-2 border-plum bg-cream ${t.frameShadow}`}
+              className={`relative flex shrink-0 flex-col border-2 border-plum bg-cream ${t.frameShadow}`}
               style={{ width: hasPhone ? browserWidthWithPhone : browserWidth }}
             >
+              {/* Absolutely positioned, so it never changes the frame size. */}
+              {project.note && (
+                <span
+                  className={`absolute -right-1.5 -top-3 z-[1] rotate-[3deg] whitespace-nowrap rounded-[4px] px-2.5 py-1 text-[13px] font-semibold sm:-right-3 sm:-top-4 sm:px-3 sm:py-[5px] sm:text-[15px] ${t.tag}`}
+                >
+                  {project.note}
+                </span>
+              )}
               <div className="flex h-[var(--tb)] shrink-0 items-center gap-2 border-b-2 border-plum bg-apricot px-3">
                 {[0, 1, 2].map((d) => (
                   <span key={d} className="hidden h-2.5 w-2.5 rounded-full border-2 border-plum sm:block" />

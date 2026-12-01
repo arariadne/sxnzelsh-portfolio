@@ -25,6 +25,8 @@ export interface Project {
   type: string;
   /** Tech shown in the work index row. */
   tech: string[];
+  /** Optional shorter tech list for the spotlight chips only; defaults to `tech`. */
+  spotlightTech?: string[];
   /** Overview statement; wrap the highlighted words in [[double brackets]]. */
   statement: string;
   /** Original description from the old site, kept verbatim. */
@@ -33,6 +35,8 @@ export interface Project {
   summary: string;
   /** Spotlight block colour. Text pairs are fixed to AA-safe combinations. */
   tone: SpotlightTone;
+  /** Optional sticker on the spotlight frame, e.g. to mark a concept project. */
+  note?: string;
   /** Extra overview paragraphs; empty strings render as visible TODO notes. */
   overview: string[];
   role: string | null;

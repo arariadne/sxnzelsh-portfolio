@@ -169,6 +169,37 @@ export const projects: Project[] = [
     image: { name: 'dismap', alt: 'Dismap disease surveillance map screenshot' }, // TODO: original is wider than 16:10, so its bottom was extended with a flat strip; replace with a 1440x900 screenshot.
     gallery: [],
   },
+  {
+    slug: 'hinay-cafe',
+    number: '08',
+    title: 'Hinay Café',
+    tagline: 'A concept café website with a custom WordPress theme and plugin.',
+    type: 'WordPress concept project',
+    tech: ['WordPress', 'PHP', 'JavaScript', 'CSS', 'GitHub Actions'],
+    spotlightTech: ['WordPress', 'PHP', 'JavaScript'],
+    statement: 'A concept website for a fictional café in Cebu, built on a [[custom classic WordPress theme]] and a companion plugin.',
+    description:
+      'A concept website for a fictional café in Cebu. I built a custom classic WordPress theme and a companion plugin.',
+    summary:
+      'A concept website for a fictional café in Cebu. I built a custom classic WordPress theme and a companion plugin.',
+    tone: 'apricot',
+    note: 'Concept project · sample content',
+    overview: [
+      'Hinay Café is a concept project, not a client project: the café is fictional and the site uses sample content.',
+      'The custom theme has a home page, an About page, a journal and search. The companion plugin adds menu items, a menu block, a REST endpoint and a reservation form.',
+      'The reservation form covers the security basics: a nonce, a honeypot, validation and a rate limit. Motion respects reduced-motion settings.',
+    ],
+    role: 'Personal project',
+    year: '2026',
+    links: [
+      { label: 'Live demo', href: 'https://hinay-cafe.great-site.net' },
+      { label: 'Source', href: 'https://github.com/arariadne/hinay-cafe' },
+    ],
+    // TODO(content): screenshot needed. Save it as assets/source/hinaycafe.png, run `npm run images`,
+    // then set: image: { name: 'hinaycafe', alt: 'Hinay Café concept website home page' }
+    image: null,
+    gallery: [],
+  },
 ];
 
 export const getProject = (slug: string) => projects.find((p) => p.slug === slug);

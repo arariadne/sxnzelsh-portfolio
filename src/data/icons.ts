@@ -34,12 +34,14 @@ import {
   siReact,
   siSass,
   siSelenium,
+  siShopify,
   siStripe,
   siSupabase,
   siTailwindcss,
   siTypescript,
   siVercel,
   siVite,
+  siWordpress,
   siZapier,
 } from 'simple-icons';
 
@@ -47,7 +49,7 @@ const list = [
   siAndroidstudio, siAngular, siCapacitor, siClaude, siCursor, siCypress, siDocker, siExpo, siExpress, siFigma,
   siFirebase, siFlutter, siGit, siGithub, siGraphql, siJavascript, siJest, siLangchain, siLaravel, siMake,
   siMongodb, siN8n, siNextdotjs, siNodedotjs, siPhp, siPuppeteer, siPython, siReact, siSass, siSelenium,
-  siStripe, siSupabase, siTailwindcss, siTypescript, siVercel, siVite, siZapier,
+  siShopify, siStripe, siSupabase, siTailwindcss, siTypescript, siVercel, siVite, siWordpress, siZapier,
 ];
 
 export const iconPaths: Record<string, string> = Object.fromEntries(list.map((i) => [i.slug, i.path]));
